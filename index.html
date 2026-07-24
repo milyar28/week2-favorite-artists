@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <title>My Favorite Artists</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- My CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="bg-dark text-white text-center py-4">
+    <h1>My Favorite Artists</h1>
+
+    <p class="mb-0">
+      Some of my favorite singers and songs
+    </p>
+  </header>
+
+  <main class="container my-5">
+
+    <div class="row align-items-center">
+
+      <!-- First Bootstrap column -->
+      <div class="col-sm-4 text-center mb-4 mb-sm-0">
+
+        <img
+          src="images/singer.jpg"
+          alt="Music and singer illustration"
+          class="img-fluid rounded shadow artist-image"
+        >
+
+      </div>
+
+      <!-- Second Bootstrap column -->
+      <div class="col-sm-8">
+
+        <div class="table-responsive">
+
+          <table class="table table-striped table-bordered table-hover">
+
+            <thead class="table-dark">
+              <tr>
+                <th>Artist</th>
+                <th>Best Song</th>
+                <th>Music Genre</th>
+              </tr>
+            </thead>
+
+            <tbody id="artistTableBody">
+              <!-- JavaScript will add the rows here -->
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">
+      Created for my Week 2 Bootstrap and JSON assignment
+    </p>
+  </footer>
+
+  <!-- My JavaScript file -->
+  <script src="js/main.js"></script>
+
+  <!-- Bootstrap 5 JavaScript -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+  </script>
+
+</body>
+</html>
